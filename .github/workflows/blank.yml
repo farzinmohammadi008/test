@@ -1,12 +1,20 @@
 name: hello world
 on: workflow_dispatch
 jobs:
-  hello:
+  bulid:
     runs-on: ubuntu-latest
     steps:
-      - name: hello step
-        run: |
-            echo "HELLOO"
-            echo " this is line"
+      - name: bulid step
+        run: echo "a demmo"
+test:
+    runs-on: ubuntu-latest
+    steps:
+      - neme: Test Phese 
+       run: echo "test run OK"
+deploy:
+    runs-on: ubuntu-lastest
+    steps:
+      - name : deploy phese
+        run: echo " deploy run OK "
 
-            
+       
