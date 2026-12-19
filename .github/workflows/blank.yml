@@ -2,8 +2,8 @@ name: hello world
 on: 
   push:
     branches:
-      -main
-       
+      - main
+      
 jobs:
   bulid:
       runs-on: ubuntu-latest
