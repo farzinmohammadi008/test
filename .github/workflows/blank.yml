@@ -6,8 +6,8 @@ jobs:
     steps:
       - name: hello step
         run: | 
-        echo "max" 
-        echo "this line"
+          echo "max"  
+          echo "this line"
         
         
         
