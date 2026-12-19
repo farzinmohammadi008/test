@@ -9,7 +9,7 @@ jobs:
   test:
       runs-on: ubuntu-latest
       steps:
-      - neme: Test Phese 
+      - name: phese test
         run: echo "test run OK"
   deploy:
       runs-on: ubuntu-lastest
