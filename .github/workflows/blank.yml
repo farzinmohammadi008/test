@@ -5,9 +5,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: hello step
-        run:| 
-        echo "hello"
-        echo "HELLO"
-        echo " hi is "
+        run: | 
+          echo "hello"
+          echo "HELLO"
+          echo " hi is "
         
         
