@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: hello step
-        run: 
+        run: | 
         echo "max" 
         echo "this line"
         
