@@ -22,7 +22,3 @@ jobs:
     steps:
       - name: deploy
         run: echo "ha"
-        
-      - background: 
-
-       
