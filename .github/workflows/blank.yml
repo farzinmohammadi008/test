@@ -12,5 +12,17 @@ jobs:
       steps:
       - name: bulid step
         run: echo "a demmo"
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: test line
+        run: echo "test is ok" 
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: deploy
+        run: echo "ha"
+        
+      - background: 
 
        
