@@ -1,18 +1,10 @@
 name: hello world
 on:
     push:
-        branches:
-            - main
-            - develop
-            - 'release/**'
-    pull_request:
-        types:
-                - opened
-        branches:
-            - main
+   
 jobs:
     bulid:
       runs-on: ubuntu-latest
       steps:
       - name: bulid step
-        run: echo "hello ${{vars.MY_NAME}}"
+        run: echo "hello ${{secrets.SECRET_DOCKER}}"
