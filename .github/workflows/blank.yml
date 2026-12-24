@@ -14,11 +14,13 @@ jobs:
         run: echo "a demmo"
   test:
     runs-on: ubuntu-latest
+    needs: bulid
     steps:
       - name: test line
         run: echo "test is ok" 
   deploy:
     runs-on: ubuntu-latest
+    needs: test
     steps:
       - name: deploy
         run: echo "ha"
